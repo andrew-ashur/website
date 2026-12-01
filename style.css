@@ -1043,3 +1043,8 @@ img {
 .book-note { margin-top: 1rem; font-size: 0.9rem; color: rgba(255, 255, 255, 0.6); }
 
 .book-note a { color: rgba(255, 255, 255, 0.85); text-decoration: underline; text-underline-offset: 2px; }
+
+.book-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: center; }
+.book-desc + .book-desc { margin-top: 1rem; }
+.book-btn-ghost { background: transparent; color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.35); }
+.book-btn-ghost:hover { border-color: #fff; color: #fff; transform: translateY(-2px); }
